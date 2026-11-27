@@ -1,0 +1,7 @@
+a=int(input("Enter the first number:"))
+b=int(input("Enter the second number:"))
+print("Sum:",a+b)
+print("Sub:",a-b)
+print("Mul:",a*b)
+print("Div:",a/b)
+print("Mod:",a%b)
